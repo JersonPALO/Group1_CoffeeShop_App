@@ -1,6 +1,6 @@
 // The one demo account for the app
 export const DEMO_ACCOUNT = {
-  name: "Demo User",
-  email: "demo@coffeeshop.com",
-  password: "demo123",
+  name: "Juan Dela Cruz",
+  email: "juan@coffeeshop.com",
+  password: "juan123",
 };

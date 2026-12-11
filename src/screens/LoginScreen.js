@@ -45,12 +45,6 @@ export default function LoginScreen() {
       <TouchableOpacity style={authStyles.loginBtn} onPress={handleLogin}>
         <Text style={{ color: '#fff', fontWeight: 'bold' }}>Log In</Text>
       </TouchableOpacity>
-
-      <View style={authStyles.demoHint}>
-        <Text style={{ fontWeight: 'bold' }}>Demo account</Text>
-        <Text>Email: {DEMO_ACCOUNT.email}</Text>
-        <Text>Password: {DEMO_ACCOUNT.password}</Text>
-      </View>
     </View>
   );
 }
