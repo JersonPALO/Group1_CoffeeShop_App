@@ -1,7 +1,6 @@
 import { useState, useContext } from 'react';
 import { View, Text, TextInput, TouchableOpacity } from 'react-native';
 import { CoffeeContext } from '../context/CoffeeContext';
-import { DEMO_ACCOUNT } from '../data/demoAccount';
 import { authStyles } from '../styles/GlobalStyles';
 
 export default function LoginScreen() {
